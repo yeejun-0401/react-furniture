@@ -251,6 +251,9 @@ const MOCK_PRODUCTS: Product[] = [
     }
 ];
 
+// think: if we need pagination, filter?
+// add getProductCategoriesById, refer select smart
+// pagination can refer protal pagination module
 export class ProductRepositoryMock implements ProductRepository{
     async getProductCategories(): Promise<ProductType[]>{
        return MOCK_PRODUCTS.map(product=>product.type)
